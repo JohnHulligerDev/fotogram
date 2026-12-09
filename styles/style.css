@@ -1,110 +1,121 @@
-*{
-    margin: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+* {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
-h1{
-    color: #fabe12;
+h1 {
+  color: #fabe12;
 }
 
-h2{
-    font-size: 56px;
-    color: #fabe12;
-    padding: 0px 0px 160px;
-    text-align: center;
+h2 {
+  font-size: 56px;
+  color: #fabe12;
+  padding: 0px 0px 160px;
+  text-align: center;
 }
 
-h3{
-    color: #fabe12;
+h3 {
+  color: #fabe12;
 }
 
-header{
-    display: flex;
-    align-items: center;
-    height: 100px;
-    width: 100%;
-    gap: 8px;
-    background: linear-gradient(90deg, #fabe12 0%,black 25%, black 75%, #fabe12 100%);
+header {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  width: 100%;
+  gap: 8px;
+  background: linear-gradient(
+    90deg,
+    #fabe12 0%,
+    black 25%,
+    black 75%,
+    #fabe12 100%
+  );
 
-    padding-left: 140px;
+  padding-left: 140px;
 }
 
-header img{
-    height: 80px;
-    width: 80px;
-    border-radius: 10px;
+header img {
+  height: 80px;
+  width: 80px;
+  border-radius: 10px;
 }
 
-main{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    padding: 160px 135px;
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 160px 135px;
 
-    background-color: black;
-    overflow: hidden;
+  background-color: black;
+  overflow: hidden;
 }
 
-
-.gallery{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    row-gap: 48px;
-    width: 1170px;
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  row-gap: 48px;
+  width: 1170px;
 }
 
-.gallery_button{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 150px;
-    height: 150px;
+.gallery_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 150px;
 
-    border: 2px solid #fabe12;
-    border-radius: 16px;
+  border: 2px solid #fabe12;
+  border-radius: 16px;
 
-    overflow: hidden;
+  overflow: hidden;
 }
 
 .gallery_button img {
-    height: 150px;
-    width: 230px;
+  height: 150px;
+  width: 230px;
 }
 
-.gallery_button:hover{
-    cursor: pointer;
-    opacity: 0.5;
+.gallery_button:hover {
+  cursor: pointer;
+  opacity: 0.5;
 }
 
 .gallery_button:focus {
-   opacity: 0.5;
+  opacity: 0.5;
 }
 
-.footer_wrapper{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 130px;
+.footer_wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 130px;
 
-    gap: 16px;
+  gap: 16px;
 
-    background: linear-gradient(90deg, #fabe12 0%, black 25%,black 75%, #fabe12 100%);
-    clip-path: ellipse(75% 100% at bottom);
+  background: linear-gradient(
+    90deg,
+    #fabe12 0%,
+    black 25%,
+    black 75%,
+    #fabe12 100%
+  );
+  clip-path: ellipse(75% 100% at bottom);
 }
 
-.footer_wrapper img{
-    width: 50px;
-    height: 50px;
+.footer_wrapper img {
+  width: 50px;
+  height: 50px;
 }
 
-footer{
+footer {
   height: 130px;
   width: 100%;
 
@@ -112,174 +123,167 @@ footer{
   background-color: black;
 }
 
-
 @media screen and (min-width: 1441px) {
-    h1{
-    -webkit-text-stroke-color:black;
+  h1 {
+    -webkit-text-stroke-color: black;
     -webkit-text-stroke-width: 0.5px;
-    }
-    main{
+  }
+  main {
     padding: 160px max(calc(50% - 720px));
-    }
+  }
 
-    .gallery{
+  .gallery {
     width: 1440px;
-    }
+  }
 }
 
+@media screen and (min-width: 1271px) and (max-width: 1300px) {
+  h1 {
+    color: #fabe12;
+  }
 
-@media screen and (min-width: 1271px) and (max-width: 1300px){
-     h1{
-        color:#fabe12;
-    }
+  h2 {
+    padding: 40px 0px 160px;
+  }
 
-    h2{
-        padding: 40px 0px 160px;
-    }
+  header {
+    display: flex;
+    align-items: center;
 
-    header{
-        display: flex;
-        align-items: center;
+    padding-left: 70px;
+  }
 
-        padding-left: 70px;
-    }
+  main {
+    padding: 160px 20px;
+  }
 
-    main{
-        padding: 160px 20px;
-    }
-
-    .gallery{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-    }
+  .gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
 }
 
+@media screen and (min-width: 770px) and (max-width: 1270px) {
+  h1 {
+    color: #fabe12;
+  }
 
-@media screen and (min-width: 770px) and (max-width: 1270px){
-     h1{
-        color:#fabe12;
-    }
+  h2 {
+    padding: 0px 0px 160px;
+  }
 
-    h2{
-        padding: 0px 0px 160px;
-    }
+  header {
+    display: flex;
+    align-items: center;
 
-    header{
-        display: flex;
-        align-items: center;
+    padding-left: 70px;
+  }
 
-        padding-left: 70px;
-    }
+  main {
+    padding: 160px 40px;
+  }
 
-    main{
-        padding: 160px 40px;
-    }
-
-    .gallery{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-    }
+  .gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
 }
 
+@media screen and (min-width: 481px) and (max-width: 769px) {
+  h2 {
+    padding: 0px 40px 40px;
+    font-size: 3rem;
+  }
 
-@media screen and (min-width: 481px) and (max-width: 769px){
-    h2{
-        padding: 0px 40px 40px;
-        font-size: 3rem;
-    }
+  header {
+    padding: 0px 20px;
+    display: flex;
+    justify-content: center;
+  }
 
-    header{
-        padding: 0px 20px;
-        display: flex;
-        justify-content: center;
-    }
+  header img {
+    height: 30px;
+    width: 30px;
+  }
 
-    header img{
-        height: 30px;
-        width: 30px;
-    }
+  main {
+    padding: 40px 20px 56px;
+    overflow: auto;
+  }
 
-    main{
-        padding: 40px 20px 56px;
-        overflow: auto;
-    }
+  .gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 16px;
+  }
 
-    
-    .gallery{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        gap: 16px;
-    }
+  .footer-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 
-    .footer-wrapper{
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-
-        padding: 0px 20px;
-        font-size: 1.5rem;
-    }    
+    padding: 0px 20px;
+    font-size: 1.5rem;
+  }
 }
 
+@media screen and (max-width: 480px) {
+  header {
+    display: flex;
+    justify-content: center;
+    width: 100%;
 
-@media screen and (max-width: 480px){
-    header{
-        display: flex;
-        justify-content: center;
-        width: 100%;
+    padding: 0px 20px;
+  }
 
-        padding: 0px 20px;
-    }
+  header img {
+    height: 30px;
+    width: 30px;
+  }
 
-    header img{
-        height: 30px;
-        width: 30px;
-    }
+  h2 {
+    padding: 0px 10px 40px;
+    font-size: 3rem;
+  }
 
-    h2{
-        padding: 0px 10px 40px;
-        font-size: 3rem;
-    }
+  main {
+    padding: 40px 20px 70px;
+  }
 
-    main{
-        padding: 40px 20px 70px;
-    }
+  .gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 16px;
+  }
 
-    .gallery{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        gap: 16px;
-    }
+  .footer-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 
+    padding: 0px 20px;
+  }
 
-    .footer-wrapper{
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
+  .footer {
+    font-size: 32px;
+  }
 
-        padding: 0px 20px; 
-    }
-
-    .footer{
-        font-size: 32px;
-    }
-
-    .legal{
-        -webkit-text-stroke-color:black;
-        -webkit-text-stroke-width: 0.3px;
-    }
+  .legal {
+    -webkit-text-stroke-color: black;
+    -webkit-text-stroke-width: 0.3px;
+  }
 }
 
-@media screen and (max-width: 350px){
-    header{
-        gap: 3px;
-    }
+@media screen and (max-width: 350px) {
+  header {
+    gap: 3px;
+  }
 }
