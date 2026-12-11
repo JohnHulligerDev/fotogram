@@ -95,6 +95,9 @@ function nextDialogContent(index) {
 
     const nextButtonRef = document.getElementById("next");
     nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${(index = 0)})"><p>→</p></button>`;
+
+    const previousButtonRef = document.getElementById("previous");
+    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`;    
   } 
   
     else {
@@ -108,7 +111,10 @@ function nextDialogContent(index) {
     pageRef.innerHTML = `${index + 2}` + " / " + `${myImgs.length}`;
 
     const nextButtonRef = document.getElementById("next");
-    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index + 1})"><p>→</p></button>`;
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index +1})"><p>→</p></button>`;
+
+    const previousButtonRef = document.getElementById("previous");
+    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`
   }
 }
 
@@ -126,7 +132,10 @@ function previousDialogContent(index) {
       `${(index = myImgs.length)}` + " / " + `${myImgs.length}`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${(index = myImgs.length - 1)})"><p>←</p></button>`;
+    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${(index = myImgs.length -1)})"><p>←</p></button>`;
+
+    const nextButtonRef = document.getElementById("next");
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
   } 
   
     else {
@@ -140,6 +149,9 @@ function previousDialogContent(index) {
     pageRef.innerHTML = `${index}` + " / " + `${myImgs.length}`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index - 1})"><p>←</p></button>`;
+    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index -1})"><p>←</p></button>`;
+
+    const nextButtonRef = document.getElementById("next");
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
   }
 }
