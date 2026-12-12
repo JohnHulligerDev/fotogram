@@ -1,18 +1,18 @@
 let imgSrc = "./assets/img/";
 
 const myImgs = [
-  "mb_cb_01.jpg",
-  "mb_cb_03.jpg",
-  "mb_cb_04.jpg",
-  "mb_cb_05.jpg",
-  "mb_cb_06.jpg",
-  "mb_cb_07.jpg",
-  "mb_cb_08.jpg",
-  "mb_cb_09.jpg",
-  "mb_cb_12.jpg",
-  "mb_cb_23.jpg",
-  "mb_cb_25.jpg",
-  "mb_cb_28.jpg",
+  "Cutest Beast base and guitar player",
+  "Cutest Beast drumer, base and guitar player",
+  "Cutest Beast drummer close up",
+  "Cutest Beast Band shot from mixer",
+  "Cutest Beast base player and singer spotlight",
+  "Cutest Beast Band on stage",
+  "Motorbreath gutarist",
+  "Motorbreath singer singing",
+  "Cutest Beast drummer",
+  "Motorbreath band on stage",
+  "Motorbreath singer",
+  "Motorbreath on stage shot from from crowd",
 ];
 
 function render() {
@@ -24,7 +24,7 @@ function render() {
 
 function getGalleryTemplate(index) {
   return ` 
-<button aria-haspopup="dialog" class="gallery_button" onclick="openDialog(${[index]})"><img src="./assets/img/${myImgs[index]}" alt="${myImgs[index]}"></button>
+<button aria-haspopup="dialog" class="gallery_button" onclick="openDialog(${[index]})"><img src="./assets/img/${myImgs[index]}.jpg" alt="${myImgs[index]}"></button>
     `;
 }
 
@@ -62,16 +62,16 @@ function openDialog(index) {
   dialogTitleRef.innerHTML = `${myImgs[index]}`;
 
   const dialogSectionRef = document.getElementById("dialogSection");
-  dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index]}" alt="${myImgs[index]}"</img>`;
+  dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index]}.jpg" alt="${myImgs[index]}"</img>`;
 
   const pageRef = document.getElementById("pageNumber");
   pageRef.innerHTML = `${index + 1}` + " / " + `${myImgs.length}`;
 
   const nextButtonRef = document.getElementById("next");
-  nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index})"><p>→</p></button>`;
+  nextButtonRef.innerHTML = `<button aria-controls="nextDialogContent" class="dialog_footer_btn" onclick="nextDialogContent(${index})"><p>→</p></button>`;
 
   const previousButtonRef = document.getElementById("previous");
-  previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index})"><p>←</p></button>`;
+  previousButtonRef.innerHTML = `<button aria-controls="previousDialogContent" class="dialog_footer_btn" onclick="previousDialogContent(${index})"><p>←</p></button>`;
 
   dialogRef.showModal();
 }
@@ -88,16 +88,16 @@ function nextDialogContent(index) {
     dialogTitleRef.innerHTML = `${myImgs[(index = 0)]}`;
 
     const dialogSectionRef = document.getElementById("dialogSection");
-    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[(index = 0)]}" alt="${myImgs[index =0]}"</img>`;
+    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[(index = 0)]}.jpg" alt="${myImgs[index =0]}"</img>`;
 
     const pageRef = document.getElementById("pageNumber");
     pageRef.innerHTML = `${(index = 0 + 1)}` + " / " + `${myImgs.length}`;
 
     const nextButtonRef = document.getElementById("next");
-    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${(index = 0)})"><p>→</p></button>`;
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialogContent" class="dialog_footer_btn" onclick="nextDialogContent(${(index = 0)})"><p>→</p></button>`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`;    
+    previousButtonRef.innerHTML = `<button aria-controls="previousDialogContent" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`;    
   } 
   
     else {
@@ -105,16 +105,16 @@ function nextDialogContent(index) {
     dialogTitleRef.innerHTML = `${myImgs[index + 1]}`;
 
     const dialogSectionRef = document.getElementById("dialogSection");
-    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index + 1]}" alt="${myImgs[index +1]}"</img>`;
+    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index + 1]}.jpg" alt="${myImgs[index +1]}"</img>`;
 
     const pageRef = document.getElementById("pageNumber");
     pageRef.innerHTML = `${index + 2}` + " / " + `${myImgs.length}`;
 
     const nextButtonRef = document.getElementById("next");
-    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index +1})"><p>→</p></button>`;
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialogContent" class="dialog_footer_btn" onclick="nextDialogContent(${index +1})"><p>→</p></button>`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`
+    previousButtonRef.innerHTML = `<button aria-controls="previousDialogContent" class="dialog_footer_btn" onclick="previousDialogContent(${index +1})"><p>←</p></button>`
   }
 }
 
@@ -125,17 +125,17 @@ function previousDialogContent(index) {
     dialogTitleRef.innerHTML = `${myImgs[(index = myImgs.length - 1)]}`;
 
     const dialogSectionRef = document.getElementById("dialogSection");
-    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[(index = myImgs.length - 1)]}" alt="${myImgs[myImgs.length - 1]}"</img>`;
+    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[(index = myImgs.length - 1)]}.jpg" alt="${myImgs[myImgs.length - 1]}"</img>`;
 
     const pageRef = document.getElementById("pageNumber");
     pageRef.innerHTML =
       `${(index = myImgs.length)}` + " / " + `${myImgs.length}`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${(index = myImgs.length -1)})"><p>←</p></button>`;
+    previousButtonRef.innerHTML = `<button aria-controls="previousDialogContent" class="dialog_footer_btn" onclick="previousDialogContent(${(index = myImgs.length -1)})"><p>←</p></button>`;
 
     const nextButtonRef = document.getElementById("next");
-    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialogContent" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
   } 
   
     else {
@@ -143,15 +143,15 @@ function previousDialogContent(index) {
     dialogTitleRef.innerHTML = `${myImgs[index - 1]}`;
 
     const dialogSectionRef = document.getElementById("dialogSection");
-    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index - 1]}" alt="${myImgs[index -1]}"</img>`;
+    dialogSectionRef.innerHTML = `<img src="./assets/img/${myImgs[index - 1]}.jpg" alt="${myImgs[index -1]}"</img>`;
 
     const pageRef = document.getElementById("pageNumber");
     pageRef.innerHTML = `${index}` + " / " + `${myImgs.length}`;
 
     const previousButtonRef = document.getElementById("previous");
-    previousButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="previousDialogContent(${index -1})"><p>←</p></button>`;
+    previousButtonRef.innerHTML = `<button aria-controls="previousDialogContent" class="dialog_footer_btn" onclick="previousDialogContent(${index -1})"><p>←</p></button>`;
 
     const nextButtonRef = document.getElementById("next");
-    nextButtonRef.innerHTML = `<button aria-controls="nextDialog" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
+    nextButtonRef.innerHTML = `<button aria-controls="nextDialogContent" class="dialog_footer_btn" onclick="nextDialogContent(${index -1})"><p>→</p></button>`;
   }
 }
